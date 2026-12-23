@@ -4,9 +4,13 @@
   "floor": "",
   "gallery": [
     "gallery\/2.png",
-    "gallery\/3.png"
+    "gallery\/3.png",
+    "gallery\/1.png",
+    "gallery\/4.png",
+    "gallery\/5.png",
+    "gallery\/6.png"
   ],
-  "galleryVersion": 1798048998687,
+  "galleryVersion": 1798049016943,
   "announcementExpires": 1798092181724,
   "floors": {}
 }
