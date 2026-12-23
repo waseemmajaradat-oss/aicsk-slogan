@@ -2,6 +2,10 @@
   "announcement": "غدا عطلة",
   "mode": "regular",
   "floor": "",
-  "gallery": [],
-  "galleryVersion": 1798007347625
+  "gallery": [
+    "gallery\/1.png",
+    "gallery\/2.png",
+    "gallery\/3.png"
+  ],
+  "galleryVersion": 1798007519164
 }
