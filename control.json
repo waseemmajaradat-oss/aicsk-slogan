@@ -1,5 +1,5 @@
 {
-  "announcement": "غدا عطلة",
+  "announcement": "غدا عطلة\nالسيت دوام",
   "mode": "regular",
   "floor": "",
   "gallery": [
@@ -7,5 +7,7 @@
     "gallery\/2.png",
     "gallery\/3.png"
   ],
-  "galleryVersion": 1798007519164
+  "galleryVersion": 1798007519164,
+  "announcementExpires": 1798092179689,
+  "floors": {}
 }
