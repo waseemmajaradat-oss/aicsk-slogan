@@ -3,11 +3,10 @@
   "mode": "regular",
   "floor": "",
   "gallery": [
-    "gallery\/1.png",
     "gallery\/2.png",
     "gallery\/3.png"
   ],
-  "galleryVersion": 1798007519164,
+  "galleryVersion": 1798048994362,
   "announcementExpires": 1798092181724,
   "floors": {}
 }
