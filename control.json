@@ -7,7 +7,9 @@
   "announcementExpires": 1798137657936,
   "floors": {
     "floor1": {
-      "mode": "regular"
+      "mode": "regular",
+      "announcement": "غدا عطلة",
+      "announcementExpires": 1798444056207
     }
   }
 }
