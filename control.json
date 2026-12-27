@@ -5,5 +5,9 @@
   "gallery": [],
   "galleryVersion": 1798049367544,
   "announcementExpires": 1798137657936,
-  "floors": {}
+  "floors": {
+    "floor1": {
+      "mode": "regular"
+    }
+  }
 }
