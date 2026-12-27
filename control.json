@@ -8,8 +8,8 @@
   "floors": {
     "floor1": {
       "mode": "regular",
-      "announcement": "غدا عطلة",
-      "announcementExpires": 1798444056207,
+      "announcement": "غدا عطلة\nالدوام للساعة 2:00",
+      "announcementExpires": 1798444106999,
       "gallery": [
         "gallery\/floor1\/1.png",
         "gallery\/floor1\/2.png",
