@@ -8,8 +8,8 @@
   "floors": {
     "floor1": {
       "mode": "regular",
-      "announcement": "غدًا يوجد درس من الساعة 1:00 الى 2:00",
-      "announcementExpires": 1798533848211,
+      "announcement": "الخميس عطله رسمية \nغدًا يوجد درس من الساعة 1:00 الى 2:00\nمس هبه افخم معلمة بالمدرسة",
+      "announcementExpires": 1798537969513,
       "gallery": [
         "gallery\/floor1\/1.png",
         "gallery\/floor1\/2.png",
