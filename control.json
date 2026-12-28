@@ -11,9 +11,10 @@
       "announcement": "الخميس عطلة\nالدوام للساعة 2:00\nالدورة الشرعية من 12:50 الى 2:00، بارك الله بكم",
       "announcementExpires": 1798624241354,
       "gallery": [
-        "gallery\/floor1\/1.png"
+        "gallery\/floor1\/1.png",
+        "gallery\/floor1\/2.png"
       ],
-      "galleryVersion": 1798451455126,
+      "galleryVersion": 1798451489848,
       "timetable": ""
     }
   }
