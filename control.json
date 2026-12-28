@@ -12,9 +12,10 @@
       "announcementExpires": 1798624241354,
       "gallery": [
         "gallery\/floor1\/1.png",
-        "gallery\/floor1\/2.png"
+        "gallery\/floor1\/2.png",
+        "gallery\/floor1\/3.png"
       ],
-      "galleryVersion": 1798451489848,
+      "galleryVersion": 1798451498140,
       "timetable": ""
     }
   }
