@@ -1,15 +1,13 @@
 {
-  "announcement": "غدا عطلة",
+  "announcement": "الخميس عطلة",
   "mode": "winter",
   "floor": "",
   "gallery": [],
   "galleryVersion": 1798049367544,
-  "announcementExpires": 1798137657936,
+  "announcementExpires": 1798627861183,
   "floors": {
     "floor1": {
       "mode": "regular",
-      "announcement": "الخميس عطلة\nالدوام للساعة 2:00\nالدورة الشرعية من 12:50 الى 2:00، بارك الله بكم",
-      "announcementExpires": 1798624241354,
       "gallery": [
         "gallery\/floor1\/1.png",
         "gallery\/floor1\/2.png",
