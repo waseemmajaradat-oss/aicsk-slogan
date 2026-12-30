@@ -10,14 +10,13 @@
   "floors": {
     "floor1": {
       "gallery": [
-        "gallery\/floor1\/1.png",
         "gallery\/floor1\/2.png",
         "gallery\/floor1\/4.png",
         "gallery\/floor1\/5.png",
         "gallery\/floor1\/6.png",
         "gallery\/floor1\/7.png"
       ],
-      "galleryVersion": 1798629344955,
+      "galleryVersion": 1798655788190,
       "timetable": "",
       "announcement": "😍 الخميس عطلة 😍\nاليوم درس الشرع على الساعة ١٢:٥٠ بارك الله بكم\nصححوا النية لله تعالى",
       "announcementExpires": 1798715462508
