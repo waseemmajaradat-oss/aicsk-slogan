@@ -9,10 +9,8 @@
   "announcementExpires": 0,
   "floors": {
     "floor1": {
-      "gallery": [
-        "gallery\/floor1\/1.png"
-      ],
-      "galleryVersion": 1798627167901,
+      "gallery": [],
+      "galleryVersion": 1798627172201,
       "timetable": ""
     }
   }
