@@ -10,10 +10,9 @@
   "floors": {
     "floor1": {
       "gallery": [
-        "gallery\/floor1\/1.png",
-        "gallery\/floor1\/2.png"
+        "gallery\/floor1\/1.png"
       ],
-      "galleryVersion": 1798627162795,
+      "galleryVersion": 1798627167901,
       "timetable": ""
     }
   }
