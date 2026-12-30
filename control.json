@@ -9,7 +9,6 @@
     "floor1": {
       "mode": "regular",
       "gallery": [
-        "gallery\/floor1\/2.png",
         "gallery\/floor1\/3.png",
         "gallery\/floor1\/4.png",
         "gallery\/floor1\/5.png",
@@ -17,7 +16,7 @@
         "gallery\/floor1\/7.png",
         "gallery\/floor1\/8.png"
       ],
-      "galleryVersion": 1798607369869,
+      "galleryVersion": 1798607374483,
       "timetable": "",
       "announcement": "الخميس عطلة\nاليوم درس الشرع على الساعة ١٢:٥٠ بارك الله بكم\nصححوا النية لله تعالى",
       "announcementExpires": 1798693598065
