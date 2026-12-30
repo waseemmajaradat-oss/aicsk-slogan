@@ -10,9 +10,15 @@
   "floors": {
     "floor1": {
       "gallery": [
-        "gallery\/floor1\/1.png"
+        "gallery\/floor1\/1.png",
+        "gallery\/floor1\/2.png",
+        "gallery\/floor1\/3.png",
+        "gallery\/floor1\/4.png",
+        "gallery\/floor1\/5.png",
+        "gallery\/floor1\/6.png",
+        "gallery\/floor1\/7.png"
       ],
-      "galleryVersion": 1798627346075,
+      "galleryVersion": 1798629023842,
       "timetable": "",
       "announcement": "",
       "announcementExpires": 0
