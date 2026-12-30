@@ -13,7 +13,9 @@
         "gallery\/floor1\/1.png"
       ],
       "galleryVersion": 1798627346075,
-      "timetable": ""
+      "timetable": "",
+      "announcement": "",
+      "announcementExpires": 0
     }
   }
 }
