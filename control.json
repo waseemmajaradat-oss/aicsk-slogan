@@ -2,8 +2,10 @@
   "announcement": "غدا الخميس عطلة",
   "mode": "regular",
   "floor": "",
-  "gallery": [],
-  "galleryVersion": 1798049367544,
+  "gallery": [
+    "gallery\/1.png"
+  ],
+  "galleryVersion": 1798626760034,
   "announcementExpires": 0,
   "floors": {
     "floor1": {
