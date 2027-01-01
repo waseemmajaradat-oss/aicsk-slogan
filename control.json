@@ -1,20 +1,20 @@
 {
-  "announcement": "غدا الخميس عطلة",
+  "announcement": "",
   "mode": "regular",
   "floor": "",
   "gallery": [
-    "gallery\/1.png"
+    "gallery/1.png"
   ],
   "galleryVersion": 1798626760034,
   "announcementExpires": 0,
   "floors": {
     "floor1": {
       "gallery": [
-        "gallery\/floor1\/2.png",
-        "gallery\/floor1\/4.png",
-        "gallery\/floor1\/5.png",
-        "gallery\/floor1\/6.png",
-        "gallery\/floor1\/7.png"
+        "gallery/floor1/2.png",
+        "gallery/floor1/4.png",
+        "gallery/floor1/5.png",
+        "gallery/floor1/6.png",
+        "gallery/floor1/7.png"
       ],
       "galleryVersion": 1798655788190,
       "timetable": "",
